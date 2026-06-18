@@ -1,0 +1,25 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.idea/
+.vscode/
+
+# Large local data and generated artifacts
+downloads/
+Sentinel-1/
+Sentinel-2_images_*/
+sentinel_images/
+worldcover_2500x2500.tif
+*.tif
+*.tiff
+
+# Training or experiment outputs
+models/
+outputs/
+artifacts/

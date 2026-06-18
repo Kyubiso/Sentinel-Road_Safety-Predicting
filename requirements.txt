@@ -1,0 +1,15 @@
+--extra-index-url https://artifactory.vgt.vito.be/api/pypi/python-packages/simple
+
+matplotlib
+numpy
+oauthlib
+opencv-python
+Pillow
+python-dotenv
+rasterio
+requests
+requests-oauthlib
+sentinelhub
+shapely
+terracatalogueclient
+torch
